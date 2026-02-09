@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greetings</title>
+</head>
+<body>
+    <h1>Hey! Whats Up.</h1>
+    <script defer>
+        var time = prompt("hey, whats the time");
+        if (time>5 && time<17){
+            alert("good morning");
+        }
+        else{
+            alert("good evening");
+        }
+    </script>
+    <br>
+    <h1>which fruit do u need?</h1>
+    <script>
+        var fruit = prompt("tell fruit name?");
+        switch(fruit){
+            case "mango": console.log("take mango");
+            break;
+            
+            case "apple": console.log("take appe");
+            break;
+
+            default: console.log("we donot have that...");
+            break;
+        }
+
+        console.log("somethin' else");
+    </script>
+</body>
+</html>
